@@ -1,8 +1,9 @@
 # go-slice-to-string
 Convert slice input into string
 
-Diberikan sebuah kasus untuk mengubah data yang berada di slice menjadi string, seperti berikut:
-Input = [1, 2, 3]
-Output = "1, 2, 3"
+Diberikan sebuah kasus untuk mengubah data yang berada di slice menjadi string, seperti berikut: <br /> 
+Input = [1, 2, 3] <br />
+Output = "1, 2, 3" <br />
 
-Input tidak selalu bertipe data integer
+<br />
+Note: Input tidak selalu bertipe data integer
